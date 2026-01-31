@@ -1,0 +1,16 @@
+{
+  "name": "Authenticator",
+  "author": {
+    "name": "kevin",
+    "email": ""
+  },
+  "assetdir": "./build/frontend",
+  "description": "Google Authenticator Alternative",
+  "version": "0.0.1",
+  "frontend": {
+    "dir": "frontend",
+    "install": "npm install",
+    "build": "npm run build"
+  },
+  "devServer": "localhost:5173"
+}

@@ -1,0 +1,1 @@
+import{q as e}from"./index-26f863b9.js";const s=e("export",{state:()=>({allAccounts:[],selectedAccounts:[]}),actions:{setAllAccounts(t){this.allAccounts=t},setSelectedAccounts(t){this.selectedAccounts=t},clearSelectedAccounts(){this.allAccounts=[],this.setSelectedAccounts=[]}}});export{s as u};
